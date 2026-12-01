@@ -81,6 +81,8 @@
 
 </div>
 
+![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=Developer-Vini&theme=2)
+
 <div align="center">
   
   <!-- Replace with your own GIFs -->
